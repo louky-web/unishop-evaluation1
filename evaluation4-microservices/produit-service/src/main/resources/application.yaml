@@ -1,0 +1,15 @@
+server:
+  port: 9001
+spring:
+  application:
+    name: produit-service
+  datasource:
+    # Sa propre base et son propre compte
+    url: jdbc:mysql://localhost:3308/unishop_produits
+    username: produit_user
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl

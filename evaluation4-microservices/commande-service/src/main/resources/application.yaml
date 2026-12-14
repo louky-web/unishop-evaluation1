@@ -1,0 +1,20 @@
+server:
+  port: 9002
+  error:
+    include-message: always
+spring:
+  application:
+    name: commande-service
+  datasource:
+    # Sa propre base et son propre compte
+    url: jdbc:mysql://localhost:3308/unishop_commandes
+    username: commande_user
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: none
+      naming:
+        physical-strategy: org.hibernate.boot.model.naming.PhysicalNamingStrategyStandardImpl
+# Adresse du service produit
+produit:
+  url: http://localhost:9001
